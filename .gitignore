@@ -1,0 +1,16 @@
+# Build artifacts
+dist/
+
+# PID files
+*.scouter
+
+# Logs
+logs/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
